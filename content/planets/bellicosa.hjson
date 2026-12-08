@@ -9,8 +9,8 @@ mesh: [
     divisions: 4
     seed: 6
     radius: 0.8
-    color1: ccbcaf
-    color2: 9e9288
+    color1: ccbcafff
+    color2: 9e9288ff
     octaves: 4
     persistence: 1.25
   }
@@ -21,8 +21,8 @@ mesh: [
     divisions: 5
     seed: 8
     radius: 0.8
-    color1: c0d6fa
-    color2: edf4ff
+    color1: c0d6faff
+    color2: edf4ffff
     octaves: 5
     persistence: 1
   }
@@ -32,7 +32,7 @@ mesh: [
    speed: 0.6
    radius: 0.067
    divisions: 6
-   color: bellicosa
+   color: eafffd66
    octaves: 3
    persistence: 0.5
    scl: 1.1
